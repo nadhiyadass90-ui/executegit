@@ -27,6 +27,8 @@ public String getDataFromPropertiesFile(String key) throws IOException
  System.out.println(UserName);
  System.out.println(PWD);
  
+ System.out.println("hii");
+ 
 // WebDriver driver=null;
 // if(Browser.equalsIgnoreCase("chrome"))
 // {
